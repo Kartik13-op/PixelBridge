@@ -1,4 +1,4 @@
-# Resolution Enhancer
+#  PixelBridge Resolution Enhancer
 
 Resolution Enhancer is a Python prototype that captures a screen region, scales the captured frames, and displays them as a borderless fullscreen overlay. It is meant for experimenting with real-time screen upscaling behavior on Windows, especially the idea of presenting generated or enhanced frames over the original display.
 
@@ -279,13 +279,13 @@ If the global shortcut does not work, run the terminal as administrator or use `
 Good next steps:
 
 - Replace `mss` with Windows Graphics Capture or DXGI Desktop Duplication.
-- Move scaling fully onto the GPU.
 - Add a shader-based sharpening pass.
 - Add better frame pacing and present timing.
 - Add a GUI for choosing source/output monitor and scaling mode.
 - Add logging and runtime diagnostics.
 - Add tests for geometry and backend selection.
 - Package as a Windows executable.
+
 
 ## License
 
