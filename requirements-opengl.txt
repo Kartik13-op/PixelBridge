@@ -1,0 +1,4 @@
+-r requirements.txt
+PyOpenGL>=3.1.7
+PyOpenGL-accelerate>=3.1.7; platform_machine != "ARM64"
+

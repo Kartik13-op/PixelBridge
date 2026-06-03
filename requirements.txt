@@ -1,0 +1,7 @@
+mss>=10.0.0
+numpy>=2.0.0
+opencv-python>=4.10.0
+pygame>=2.6.0
+keyboard>=0.13.5
+pywin32>=306; platform_system == "Windows"
+
