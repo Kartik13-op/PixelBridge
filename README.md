@@ -4,6 +4,10 @@ Resolution Enhancer is a Python prototype that captures a screen region, scales 
 
 This is an early prototype, not a finished commercial scaler. It currently uses `mss` for screen capture and `pygame`/SDL, OpenCV, or optional OpenGL for presentation.
 
+# Important NOTE
+
+I would not count on this bypassing anticheats or antiviruses running in background. It does not intentionally bypass anything, and trying to bypass anticheat systems in games is not something I can help with. Also, fullscreen overlays, global hotkeys, screen capture, and click-through windows can look suspicious to some anticheat systems even if your intent is harmless. For testing, use offline games, DRM-free games, emulators, benchmark tools, or your own demo apps.
+
 ## What It Does
 
 - Captures a monitor or a custom screen rectangle.
